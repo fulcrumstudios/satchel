@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Satchel Website & Downloads
+    url: https://get.satchel.tv
+    about: Get Satchel for TV, phone, or Windows PC Host.
+  - name: Security Vulnerability (Private)
+    url: mailto:security@satchel.tv
+    about: Report security issues privately via email.
